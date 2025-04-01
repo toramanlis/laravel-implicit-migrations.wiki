@@ -10,7 +10,7 @@
 - [Configuration](3.-Configuration)
     - [`database.model_paths`](3.-Configuration#databasemodel_paths)
     - [`database.auto_infer_migrations`](3.-Configuration#databaseauto_infer_migrations)
-    - [`database.implications.<implication_name_in_snake>`](3.-Configuration#databaseimplicationsimplication_name_in_snake)
+    - [`database.implications.<implication_name_in_snake_case>`](3.-Configuration#databaseimplicationsimplication_name_in_snake_case)
 - [Manual Migrations](4.-ManualMigrations)
 - [Implication Reference](5.-ImplicationReference)
     - [`Table`](5.-ImplicationReference#table)
